@@ -1,0 +1,3 @@
+Sometimes, we want to write an article, an HTML page, a report, a book or something where we want to be focused only on the content. But what happens when that content has to be in markdown format for a post, in HTML for a blog, maybe we also want it in several languages. It could be very helpful to write the content once and have several templates that can produce different publications at the same time. Especially when we want to update something, in this way we are able to change just the source of the content and propagate the change everywhere.
+
+TO DO
