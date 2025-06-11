@@ -6,13 +6,13 @@ Questi esempi servono a suggerire dei casi d'uso, ma non mostreranno tutte le fu
 
 Un caso classico è la scrittura di un libro, con indice, capitoli, titoli, formattazione in linea, immagini. Vediamo il contenuto sorgente, saltando la parte dei template perché è quella che va maggiormente studiata, ma anche, una volta pronta, è quella di cui ci si può "dimenticare":
 
-![Esempio di contenuto scritto in Tagged Text](https://raw.githubusercontent.com/Silvan87/TaggedText/refs/heads/master/docs/source/wiki/images/tagged-text-content-example-it.png)
+[[https://raw.githubusercontent.com/Silvan87/TaggedText/refs/heads/master/docs/source/wiki/images/tagged-text-content-example-it.png|alt=Esempio di contenuto scritto in Tagged Text]]
 
 Notare lo stile principale di TaggedText. Si usa un cancelletto per definire un tag che qualifica una porzione di testo che può rimanere in linea o andare a capo. È anche possibile tabulare il contenuto senza che abbia effetti sul contenuto. La colorazione della sintassi distingue tra tag di primo livello (con 1 solo cancelletto) e di secondo o successivo livello (con 2 o più cancelletti). Il secondo aspetto caratterizzante è la qualificazione di una porzione di testo dentro un testo taggato. Questo viene fatto con lo stile dei commenti **/\***in-linea**\*/** che si ritrovano in vari linguaggi di programmazione con l'aggiunta di un fine qualificatore **\*/**. È anche possibile specificare un tag in linea senza contenuto, per esempio **#**N**#** serve come segnaposto per inserire una nota che sarà automaticamente numerata. Anche il simbolo **#** è relativo ad un diffuso modo di definire commenti in vari linguaggi di programmazione. L'idea di fondo è avere il testo così com'è, inserendo dei tag che come dei commenti specificaranno come dovrà essere trattato il testo.
 
 Vediamo ora una possibile pubblicazione basata sul contenuto appena visto:
 
-![Esempio di pubblicazione prodotta con Tagged Text](https://raw.githubusercontent.com/Silvan87/TaggedText/refs/heads/master/docs/source/wiki/images/tagged-text-publication-example-it.png)
+[[https://raw.githubusercontent.com/Silvan87/TaggedText/refs/heads/master/docs/source/wiki/images/tagged-text-publication-example-it.png|alt=Esempio di pubblicazione prodotta con Tagged Text]]
 
 Un altro esempio ricorrente è la scrittura di un report, dove magari abbiamo degli oggetti da descrivere con varie proprietà, per esempio dei test. Così, possiamo definire il contenuto astratto dell'oggetto e poi usarlo in un template per costruire una tabella o un paragrafo che riporti in modo più discorsivo o formattato lo stato di questo oggetto. Ecco un esempio di contenuto sorgente:
 
