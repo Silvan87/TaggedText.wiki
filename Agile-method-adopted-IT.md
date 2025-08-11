@@ -4,7 +4,7 @@ Il metodo di sviluppo software tenuto come riferimento in questo progetto è [Ag
 
 Prima di addentrarci nelle personalizzazioni, illustrerò il metodo Agile Scrum nella sua forma più nota e diffusa.
 
-## Introduzione ad Agile Scrum
+## Introduzione
 
 I principi dei metodi agili sono nati autonomamente e contemporaneamente in molte grandi aziende già negli anni '80. E simbolicamente viene pubblicato il [Manifesto Agile](https://agilemanifesto.org/iso/it/principles.html) nel 2001. Non si tratta di una precisa metodologia, ma di una filosofia di sviluppo software che influenzerà molte metodologie considerate agili. Facendo una sintesi dei 12 principi del manifesto, emerge l'importanza di mettere al centro il cliente. Implicitamente si rifiuta il metodo di sviluppo "a cascata" per accogliere cambiamenti di requisito in corso d'opera, dunque lo sviluppo viene portato avanti in cicli di brevi rilasci. Così diventa necessario avere frequenti incontri tra committente, analisti, sviluppatori e tester. La priorità è il software funzionante e ci si focalizza sull'ottimizzazione dei processi per la quale il team auto-organizzato regolarmente riflette con l'obiettivo di migliorarsi sempre.
 
@@ -14,7 +14,7 @@ Il termine *scrum* è preso da una fase nel gioco del rugby in cui le squadre si
 
 Agile Scrum è un framework che definisce ruoli, regole, eventi e artefatti per rendere lo sviluppo del software sostenibile anche quando riguarda prodotti complessi. Il software qui realizzato non è un prodotto complesso, ma uno degli intenti era quello di offrire un esempio didattico su come funziona Agile Scrum nella pratica, o almeno una sua personalizzazione, e partire con un software relativamente semplice ne facilita la comprensione. Va inoltre tenuto presente che ogni azienda personalizza questo metodo secondo le proprie necessità. Si possono usare diverse piattaforme di gestione delle *user story* e di tutti gli artefatti prodotti (una delle più famore è Jira), si possono integrare altri strumenti affini ai principi agili (es. Kanban), o si possono semplificare alcuni eventi per team piccoli che magari lavorano su qualche prototipo.
 
-## Il concetto di sprint
+## Concetto di sprint
 
 Lo sviluppo del software avviene tramite piccoli rilasci incrementali, così che le nuove caratteristiche sviluppate siano testate e portate in produzione, ovvero usate dall'utente finale. In base ai feedback del cliente sarà possibile arricchire le funzioni apprezzate o prendere nuove direzioni, questo fa parte dell'adattamento dinamico alle esigenze di mercato. Questo ciclo di pianificazione, sviluppo, test e rilascio è chiamato *sprint*. Ogni sprint ha una durata di tempo predefinita perché si vorrebbe rendere lo sviluppo *time-boxed* ovvero inscatolabile in periodi di tempo definiti. Nella maggior parte dei casi dura 2 settimane, ma si può personalizzare generalmente da 1 settimana a 1 mese.
 
@@ -24,7 +24,7 @@ Se nei progetti liberi e volontari il *time-boxed* è ovviamente impossibile, an
 
 Nonostante queste difficoltà, spesso presenti in un contesto reale, si cerca di fare una stima dell'impegno necessario per sviluppare ogni *user story*. Ma prima di entrare nel merito della stima, vediamo più in dettaglio come si struttura uno sprint. Lo *sprint* inizia con la pianificazione dello sprint, seguirà un periodo di sviluppo con momenti per rivisitare la pianificazione interagendo con il committente, a fine di ogni sviluppo ci sarà il testing e, come evento conclusivo, sarà mostrato al committente il risultato raggiunto e rilasciato nell'ambiente che si ritiene più idoneo.
 
-## Pianificazione dello sprint
+## Pianificazione sprint
 
 Tutto inizia dal committente o *product owner* o un referente che ne riporta le richieste. Queste richieste devono essere scomposte in caratteristiche minime da descrivere in una *user story*. Le storie utente possono essere numerose e vengono raccolte in un registro delle storie del prodotto, il *product backlog*. In questo registro le storie possono essere ordinate in base alla loro priorità dal product owner, che principalmente si prende cura del product backlog, ma anche il team di sviluppo è coinvolto in esso durante eventi successivi di *backlog refinement*.
 
@@ -36,7 +36,7 @@ Per stabilire quante US vanno inserite nello *sprint backlog*, seppure ci sarà 
 
 Più specificatamente, i numeri scelti per la stima fanno parte della serie di Fibonacci (es. 1, 2, 3, 5, 8, 13, 21...), a volte con ulteriori approssimazioni. Il motivo è dovuto alla difficoltà della stima, se la scelta fosse graduale sarebbe difficile aggiungere un punto in più o in meno con l'alone di incertezza che sempre accompagna le US. Quindi, si preferiscono fare salti con un andamento esponenziale (ogni numero ripete se stesso e poco più della sua metà). Questo rende più facile comparare il gradino precedente con il successivo, anche se rafforza il senso di incertezza del tempo che effettivamente ci vorrà. Inoltre, questo punteggio non è direttamente relazionato alle ore di lavoro richieste. Indicativamente, con i primi sprint, si constata sperimentalmente quanti *story point* il team riesce a coprire. Questi story point sono i punti totali della somma di tutte le US concluse in uno sprint e rappresentano anche la capacità di completare US del team. Una volta definito questo valore (revisionabile con il tempo), per ogni sprint, si scelgono tante US per arrivare a quel punteggio massimo o appena sotto.
 
-### Scrittura di una user story
+### Scrittura user story
 
 Le US sono organizzate e condivise con il team tramite una piattaforma online. Una delle più famose è [Jira](https://www.atlassian.com/it/software/jira), ma anche [Polarion ALM](https://polarion.plm.automation.siemens.com/products/polarion-alm) e non mancano soluzioni proprietarie delle aziende. Queste piattaforme devono gestire molti tipi di artefatti: user story, ticket per un difetto, documentazione dei requisiti, attività secondarie, descrizione ed esito dei test, product backlog, sprint backlog, ecc. Un concetto generico che astrae tutti questi "ticket" è *work item* (articolo di lavoro). In base al progetto, si decide quali tipi di work item creare, come chiamarli, quali campi devono presentare, quali devono essere obbligatori, ecc. Si possono creare utili collegamenti tra work item che esprimono dipendenze o contesti di origine o altre relazioni. Inoltre, i vari tipi di work item sono spesso raccolti in categorie. Per esempio, abbiamo già visto che tutte le US da sviluppare sono contenute nel product backlog e di sprint in sprint, un sotto insieme di US farà parte dello sprint backlog.
 
@@ -72,7 +72,7 @@ Indicativamente, prima del nuovo sprint planning e dopo lo sprint review si coll
 
 Qui si chiude il ciclo la cui unità è uno sprint per ripartire con un nuovo sprint planning. Si potrebbero approfondire ulteriori aspetti come gli ambienti di test e di produzione, come gestire l'automazione dei test, in quale percentuale il codice debba essere coperto da unit test, una panoramica più estesa sugli strumenti integrativi per Agile Scrum, i principali metodi con cui impostare una retrospettiva, ed un focus più specifico sui flussi continui (integrazione continua, distribuzione continua, rilascio continuo). Però, quanto visto fin qui è abbastanza da offrire un'idea chiara e pratica di come usare Agile Scrum. Un ruolo importante e conclusivo che ancora manca è quello dello *scrum master*.
 
-## Lo scrum master
+## Scrum master
 
 Ad una persona, lo *scrum master*, viene affidato il compito di aiutare il team a mettere in pratica al meglio il metodo scrum e a sollevare gli altri membri da qualsiasi incombenza che non riguardi strettamente il compito di cui devono occuparsi per la riuscita di ogni sprint. Quindi si occupa di pianificare gli eventi, presentarli, gestire i tempi di dialogo tra i partecipanti, prendere nota di quanto emerge così da risolvere problemi tecnici o burocratici, aiuta il PO a tenere ordinato il product backlog, può mitigare e risolvere eventuali conflitti interni al team, può aiutare ciascun membro a migliorare la propria integrazione e partecipazione nel metodo Agile Scrum.
 
@@ -106,7 +106,7 @@ Il progetto è stato portato avanti di sprint in sprint, costituiti dagli elemen
 
 Nello Slow Agile Scrum è possibile ritrovare lo sprint più come flusso logico che come eventi temporali. Infatti, c'è un momento iniziale in cui si decide di affrontare un certo numero di elementi di lavoro (spesso storie utente), si assegnano le sotto attività immediatamente affrontabili e segue un periodo di sviluppo. Verso la fine dello sprint ci sarà una maggiore attività di testing, infine, si rilascia la nuova versione in remoto così che sia pubblicamente disponibile. Se il software è in utilizzo, si può anche cogliere l'occasione di utilizzarlo per approfondire meglio il suo comportamento e la sua affidabilità.
 
-## Pianificazione dello sprint
+## Pianificazione sprint
 
 Quasi ogni storia utente prevede un intervento sulla documentazione che deve sempre restare aggiornata, uno sviluppo del codice, e la creazione di nuovi test per i nuovi sviluppi insieme al loro esito positivo. Però, emergono necessità di ristrutturazione del codice da parte degli sviluppatori, difetti da correggere, necessità di ulteriori test a cui non si era pensato o integrazioni specifiche alle documentazioni. Solitamente una storia utente dovrebbe coprire tutti gli aspetti coinvolti, ma realisticamente sfugge sempre qualcosa. Quindi, è il motivo per cui devono coesistere altri elementi di lavoro affianco alle storie utente, primi tra tutti i difetti da correggere. E' molto importante far presente che non solo il PO crea elementi nella bacheca condivisa, ma chiunque deve poter creare elementi da sottoporre all'attenzione di tutti, questo fa parte della filosofia Agile. Solo uno sviluppatore può far presente che c'è la necessità di ristrutturare il codice in alcuni suoi punti. Più facilmente un tester può notare la necessità di nuovi test per sorvegliare le regressioni, oltre al fatto che spesso aprirà difetti da correggere. Dunque, il committente non vedrà nel Product backlog solo i suoi elementi, ma quelli di tutti e potrà deciderne la priorità, se sospenderli per un periodo o se completarli nel prossimo sprint.
 
