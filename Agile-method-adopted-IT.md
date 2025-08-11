@@ -78,6 +78,8 @@ Ad una persona, lo *scrum master*, viene affidato il compito di aiutare il team 
 
 # Slow Agile Scrum
 
+## Introduzione
+
 La personalizzazione che ho fatto di Agile Scrum consiste principalmente nell'aver tolto il requisito "time-boxed" allo sprint. Dunque, non c'è più la stima delle US e si privilegia il valore della qualità rispetto alla rapidità di consegna. Mi son reso conto che questo approccio rientra pienamente nella filosofia [Slow](https://it.wikipedia.org/wiki/Movimento_Slow) e ho pensato di chiamare questa variante del metodo "Slow Agile Scrum". Può risultare un po' contraddittorio accostare i concetti di lentezza e agilità, ma ciò a cui essi si riferiscono è in realtà compatibile. "Slow" indica che si prende il tempo necessario per raggiungere un elevato livello di qualità senza darsi scadenze, ed anche ricorda che si è in un contesto di volontariato o sviluppo libero per cui si prosegue quando si può. Mentre "Agile" indica la flessibilità e la riadattabilità dei processi e delle risorse in vista dell'obiettivo fissato, non va inteso come sinonimo di "veloce".
 
 ## Dashboard locale
