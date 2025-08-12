@@ -70,31 +70,31 @@ At the beginning of this meeting, further questions may be asked about the US cu
 
 At the end of the development phase — which involves some backlog refinement events — when all US have been developed and tested, there is a concluding event called _sprint review_, where the work completed is shown to the PO for final acceptance. The event is attended by the entire team and, in addition to the PO, by other stakeholders who are interested in the progress of the feature or epic.
 
-### Retrospective
+## Retrospective
 
 Typically held before the new sprint planning and after the sprint review, the _retrospective_ is a highly important event whose effectiveness depends on the responsible engagement of each team member. The team analyzes allocated resources, tools, processes, specific issues the current project may be facing, or any concern a member feels is worth raising. To avoid discouraging team members, it's essential to emphasize that all feedback is welcome — judgments and pride must be set aside to embrace the opportunity for an honest assessment of how things are going and how they could improve. It’s a moment of growth for the team, aiming to maximize learning from each sprint experience, and an occasion to revise, refine, and adapt the methodology to the specific needs of the team and project.
 
 This wraps up the cycle, whose unit is a sprint, allowing a new sprint planning phase to begin. Further aspects could be explored—such as testing and production environments, managing test automation, the percentage of code that should be covered by unit tests, a broader overview of complementary tools for Agile Scrum, main approaches for setting up a retrospective, and a deeper focus on continuous flows (continuous integration, continuous delivery, continuous release). However, everything covered so far is sufficient to offer a clear and practical understanding of how to use Agile Scrum. One final and crucial role that hasn’t yet been introduced is that of the _Scrum Master_.
 
-### Scrum Master
+## Scrum Master
 
 A person, the _Scrum Master_, is tasked with helping the team apply the Scrum method effectively and relieving other members from any burden unrelated to their specific role in ensuring each sprint’s success. Thus, they handle planning the events, presenting them, managing communication timing among participants, taking note of emerging issues to resolve technical or bureaucratic problems, assisting the PO in keeping the product backlog organized, mediating and resolving potential internal team conflicts, and helping each member improve their integration and engagement within the Agile Scrum methodology.
 
-## Slow Agile Scrum
+# Slow Agile Scrum
 
-### Introduction
+## Introduction
 
 The customization I've made to Agile Scrum primarily consists of removing the _time-boxed_ requirement from the sprint. Thus, user story estimation no longer takes place and quality is prioritized over delivery speed. I realized this approach fully aligns with the [[Slow philosophy](https://en.wikipedia.org/wiki/Slow_movement)](https://en.wikipedia.org/wiki/Slow_movement), and I decided to name this variant of the method _Slow Agile Scrum_. Combining the concepts of slowness and agility may seem contradictory, but what they refer to is actually compatible. _Slow_ means taking the necessary time to achieve a high level of quality without imposing deadlines, and also reflects a voluntary or free development context where progress happens as availability allows. _Agile_, on the other hand, stands for process and resource flexibility in pursuit of the goal, and should not be misunderstood as a synonym for “fast.”
 
-### Local Dashboard
+## Local Dashboard
 
 To support this method, instead of relying on external servers, I created a dashboard in a local HTML file that’s easily integrable into any project. This tool is available on GitHub at [Scrum Local Dashboard](https://github.com/Silvan87/ScrumLocalDashboard), and for the specific case in question it has been placed in the [docs folder](https://github.com/Silvan87/TaggedText/tree/master/docs).
 
-### Slow Sprint
+## Slow Sprint
 
 The project was carried out during free time, and therefore irregularly with long pauses. Sprints in Slow Agile Scrum are not time-bound, yet the sprint can still be recognized more as a logical flow than as time-based events. Indeed, there was always a planning phase with the writing of _user stories_. Then, a number of work items (often user stories) were tackled simultaneously, with immediately actionable subtasks assigned, followed by a development phase. Toward the end of the sprint, there was more testing activity to verify regressions, and finally, a new remote version was released so it would be publicly available. If the software is in use, the opportunity may be taken to further explore its behavior and reliability in actual practice.
 
-### Sprint Planning
+## Sprint Planning
 
 Almost every US involves documentation updates, code development, and the creation of new tests for recent developments—along with a successful test outcome. However, needs often arise such as code refactoring requested by developers, bugs that must be fixed, additional tests that were initially overlooked, or specific documentation updates. Ideally, a US should cover all relevant aspects, but realistically, something is always missed. Therefore, user stories must coexist with other work items, especially defects (bugs) that need fixing. It's very important to highlight that not only the PO creates items on the shared board—anyone should be able to create items to bring to everyone's attention. This reflects the _Agile_ philosophy. Only a developer can point out the need for refactoring certain parts of the code. More often, a tester may notice the need for additional tests to monitor regressions, and may open bugs that need fixing. Consequently, the client won't see only their items in the Product Backlog, but everyone's contributions—and can decide their priority, postpone them temporarily, or include them in the next sprint.
 
@@ -114,10 +114,10 @@ To compensate for the lack of this third quality in US titles, there is a _Visio
 
 The checklist within each work item clearly outlines all the subtasks that need to be completed for the item to be considered done. These subtasks can include tests, documentation updates, or other actions, but that doesn’t mean a new work item must be created for each one. Subtasks can be assigned to a specific person, including their role. Although I developed this tool as a full stack developer, it’s useful to visualize the different roles involved in completing tasks. This offers a framework for handing off work to collaborators, which is essential in open-source software development.
 
-### Retrospective
+## Retrospective
 
 The retrospective is also part of this project. It definitely adds more value in a team setting, but even when working solo, after every distributable release — that is, at the end of each sprint — one can reflect on the method being used, the tools, encountered challenges, what worked well, and so on. Based on this experience, the workflow can be further refined. I didn’t originally envision Slow Agile Scrum as the ideal approach for this project, nor did I have Scrum Local Dashboard ready to use. But through reflection (in full Slow philosophy), I gradually equipped myself with these conceptual and software tools during the journey. I will keep doing these retrospectives at every milestone to uncover new strategies and tools that make future work more productive.
 
-### Everyone Scrum Master
+## Everyone Scrum Master
 
 The Scrum Master role is absent in Slow Agile Scrum. In practice, everyone must act as a Scrum Master — fully aware of the methodology. In volunteer-based work, it’s unlikely to have someone dedicated to logistical and organizational concerns. In a collaborative team setting, dialogue among members should offer mutual support toward reaching the shared goal.
