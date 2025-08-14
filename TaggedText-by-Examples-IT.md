@@ -1,4 +1,4 @@
-# Esempi della sintassi TaggedText e come usarla
+# Esempi della sintassi TaggedText
 
 Supponiamo di voler scrivere un articolo o una pagina HTML o un report o un libro o qualcosa di cui vogliamo concentrarci solo sul suo contenuto. A volte capita che quel contenuto debba essere in formato markdown per un post, in HTML per una newsletter, e magari lo vogliamo anche in diverse lingue. Potrebbe essere molto utile scrivere il contenuto una sola volta e avere diversi modelli (template) che possano produrre diverse pubblicazioni contemporaneamente. Soprattutto quando vorremo aggiornare lo scritto, potremo modificare la sola fonte del contenuto e propagare la modifica ovunque.
 
