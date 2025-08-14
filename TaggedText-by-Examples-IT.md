@@ -1,10 +1,10 @@
 # Esempi della sintassi TaggedText e come usarla
 
-Supponiamo di voler scrivere un articolo o una pagina HTML o un report o un libro o qualcosa di cui vogliamo concentrarci solo sul suo contenuto. A volte capita che quel contenuto debba essere in formato markdown per un post, in HTML per una mewsletter, e magari lo vogliamo anche in diverse lingue. Potrebbe essere molto utile scrivere il contenuto una sola volta e avere diversi modelli che possano produrre diverse pubblicazioni contemporaneamente. Soprattutto quando vorremo aggiornare lo scritto, potremo modificare la sola fonte del contenuto e propagare la modifica ovunque.
+Supponiamo di voler scrivere un articolo o una pagina HTML o un report o un libro o qualcosa di cui vogliamo concentrarci solo sul suo contenuto. A volte capita che quel contenuto debba essere in formato markdown per un post, in HTML per una newsletter, e magari lo vogliamo anche in diverse lingue. Potrebbe essere molto utile scrivere il contenuto una sola volta e avere diversi modelli (template) che possano produrre diverse pubblicazioni contemporaneamente. Soprattutto quando vorremo aggiornare lo scritto, potremo modificare la sola fonte del contenuto e propagare la modifica ovunque.
 
-Questi esempi servono a suggerire dei casi d'uso, ma non mostreranno tutte le funzionalità di TaggedText, per le quali si rimanda alla Documentazione tecnica.
+Questi esempi servono a suggerire dei casi d'uso, ma non mostreranno tutte le funzionalità di TaggedText, per le quali si rimanda alla _documentazione tecnica_ e al _manuale utente_.
 
-Un caso classico è la scrittura di un libro, con indice, capitoli, titoli, formattazione in linea, immagini. Vediamo il contenuto sorgente, saltando la parte dei template perché è quella che va maggiormente studiata, ma anche, una volta pronta, è quella di cui ci si può "dimenticare":
+Un caso classico è la scrittura di un libro, con indice, capitoli, titoli, formattazione in linea, immagini. Vediamo il contenuto sorgente, saltando la parte dei modelli (template) perché è quella che va maggiormente studiata, ma anche, una volta pronta, è quella di cui ci si può "dimenticare":
 
 [[https://raw.githubusercontent.com/Silvan87/TaggedText/refs/heads/master/docs/source/wiki/images/tagged-text-content-example-it.png|alt=Esempio di contenuto scritto in Tagged Text]]
 
@@ -14,13 +14,15 @@ Vediamo ora una possibile pubblicazione basata sul contenuto appena visto:
 
 [[https://raw.githubusercontent.com/Silvan87/TaggedText/refs/heads/master/docs/source/wiki/images/tagged-text-publication-example-it.png|alt=Esempio di pubblicazione prodotta con Tagged Text]]
 
-Un altro esempio ricorrente è la scrittura di un report, dove magari abbiamo degli oggetti da descrivere con varie proprietà, per esempio dei test. Così, possiamo definire il contenuto astratto dell'oggetto e poi usarlo in un template per costruire una tabella o un paragrafo che riporti in modo più discorsivo o formattato lo stato di questo oggetto. Ecco un esempio di contenuto sorgente:
+I modelli che creano una pubblicazione sono ovviamente riutilizzabili per tanti dei nostri contenuti. Potremmo avere un modello base che genera e-book e poi dobbiamo solo personalizzare alcuni aspetti quando produrremo futuri e-book.
 
-TODO
+Un altro esempio ricorrente è la scrittura di un report, dove magari abbiamo degli oggetti da descrivere con varie proprietà, per esempio dei test. Così, possiamo definire il contenuto astratto dell'oggetto e poi usarlo in un modello per costruire una tabella o un paragrafo che riporti in modo più discorsivo o formattato lo stato di questo oggetto. Ecco un esempio di contenuto sorgente:
+
+[[https://raw.githubusercontent.com/Silvan87/TaggedText/refs/heads/master/docs/source/wiki/images/tagged-text-content-example-2-it.png|alt=Esempio di contenuto scritto in Tagged Text]]
 
 Ed ecco un esempio di cosa potrebbe generare un modello TaggedText:
 
-TODO
+[[https://raw.githubusercontent.com/Silvan87/TaggedText/refs/heads/master/docs/source/wiki/images/tagged-text-publication-example-2-it.png|alt=Esempio di pubblicazione prodotta con Tagged Text]]
 
 È il caso di vedere anche qualche regola per i modelli. L'autore è libero di inventare i tag che desidera: titolo, paragrafo, nome, colore, data-pubblicazione, enfatizza, ecc. Poi dovrà creare una regola sul file modello per gestire questi tag inventati. La regola più comune è 'tag' che prende il contenuto con cui abbiamo taggato qualcosa e lo arricchisce con del testo.
 
