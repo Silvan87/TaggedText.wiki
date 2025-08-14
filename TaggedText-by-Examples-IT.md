@@ -2,7 +2,7 @@
 
 Supponiamo di voler scrivere un articolo o una pagina HTML o un report o un libro o qualcosa di cui vogliamo concentrarci solo sul suo contenuto. A volte capita che quel contenuto debba essere in formato markdown per un post, in HTML per una newsletter, e magari lo vogliamo anche in diverse lingue. Potrebbe essere molto utile scrivere il contenuto una sola volta e avere diversi modelli (template) che possano produrre diverse pubblicazioni contemporaneamente. Soprattutto quando vorremo aggiornare lo scritto, potremo modificare la sola fonte del contenuto e propagare la modifica ovunque.
 
-Questi esempi servono a suggerire dei casi d'uso, ma non mostreranno tutte le funzionalità di TaggedText, per le quali si rimanda alla _documentazione tecnica_ e al _manuale utente_.
+Questi esempi servono a suggerire dei casi d'uso, ma non mostreranno tutte le funzionalità di TaggedText, per le quali si rimanda alla _documentazione tecnica_ e al _manuale dell'utente_ nella cartella [docs](https://github.com/Silvan87/TaggedText/tree/master/docs/ita).
 
 Un caso classico è la scrittura di un libro, con indice, capitoli, titoli, formattazione in linea, immagini. Vediamo il contenuto sorgente, saltando la parte dei modelli (template) perché è quella che va maggiormente studiata, ma anche, una volta pronta, è quella di cui ci si può "dimenticare":
 
@@ -24,6 +24,6 @@ Ed ecco un esempio di cosa potrebbe generare un modello TaggedText:
 
 [[https://raw.githubusercontent.com/Silvan87/TaggedText/refs/heads/master/docs/source/wiki/images/tagged-text-publication-example-2-it.png|alt=Esempio di pubblicazione prodotta con Tagged Text]]
 
-È il caso di vedere anche qualche regola per i modelli. L'autore è libero di inventare i tag che desidera: titolo, paragrafo, nome, colore, data-pubblicazione, enfatizza, ecc. Poi dovrà creare una regola sul file modello per gestire questi tag inventati. La regola più comune è 'tag' che prende il contenuto con cui abbiamo taggato qualcosa e lo arricchisce con del testo.
+Verrà ora illustrata qualche regola per i modelli (template) per farsi un'idea di come si passa dal contenuto sorgente alla pubblicazione, che in questi casi è sempre un file html, ma potrebbe essere qualsiasi file testuale. Questa mini guida per esempi è molto introduttiva e per una completa padronanza di TaggedText si rimanda alla _documentazione tecnica_ e al _manuale utente_.
 
-TODO
+L'autore è libero di inventare i tag che desidera: titolo, paragrafo, nome, colore, data-pubblicazione, enfatizza, ecc. Poi dovrà creare una regola sul file modello per gestire questi tag inventati. Qui sono raccolti sono alcuni esempi, le regole per i modelli (template) sono illustrate nella _documentazione tecnica_ (attualmente più completa) e nel _manuale dell'utente_ (ancora non pronto), entrambi nella cartella [docs](https://github.com/Silvan87/TaggedText/tree/master/docs/ita).
