@@ -1,0 +1,13 @@
+Questo progetto, oltre alla realizzazione della sintassi TaggedText, ha uno scopo didattico. Il progetto vuole anche essere un esempio di un metodo da seguire per sviluppare un software, per documentarlo, per condividere e gestire le versioni del codice, per scrivere codice pulito, manutenibile e testabile, e offrire una guida per conoscere tutti gli aspetti da considerare prima, durante e dopo lo sviluppo, come anche una raccolta di modelli architetturali da usare a seconda delle necessità nei propri software e di alcuni strumenti utili ad uno sviluppatore.
+
+## Metodi di sviluppo agile
+
+Ci sono svariati metodi di sviluppo che seguono i _principi agili_, ma probabilmente il più diffuso è **Agile Scrum**. Una sua presentazione dettagliata, come anche un'introduzione ai principi agili, è possibile trovarla sul wiki [Agile Scrum](https://github.com/Silvan87/TaggedText/wiki/Agile-method-adopted-IT#agile-scrum). Inoltre, in questo progetto nato e sviluppato nel tempo libero, ho dovuto seguire una variante di Scrum che rimuove la durata definita di uno _sprint_ e la stima delle _storie utente_. Ho chiamato questa variante [Slow Agile Scrum](https://github.com/Silvan87/TaggedText/wiki/Agile-method-adopted-IT#slow-agile-scrum) approfondita nel relativo wiki.
+
+Il concetto _Agile_ nasce come superamento dello sviluppo "a cascata", in cui c'era un lungo ciclo di tanti mesi o più di un anno di analisi, sviluppo, test e riscontri del cliente; caratterizzato da rigidità procedurale, lentezza dei feedback, scarsa comunicazione tra i diversi ruoli nelle diverse fasi dello sviluppo. Da cui risultavano importanti perdite di tempo, lunghe attese per prendere altre direzioni di sviluppo, l'utente finale risultava l'ultima voce ascoltata, come anche la comunicazione con i dipendenti era più unidirezionale che bidirezionale perdendo il contatto con un punto di vista prezioso di chi lavora sul campo, nonché un'inefficienza dei finanziamenti al progetto.
+
+I _principi agili_ rovesciano l'approccio mettendo al centro il cliente. I cicli di rilascio diventano brevi per offrire feedback veloci in cui tutto il team partecipa, in modo da far emergere ogni punto di vista (committente, analista, sviluppatore, tester). Il team acquisisce più autonomia, può auto-organizzarsi e diventano gestibili i cambiamenti di requisito in corso d'opera per seguire in modo più efficiente la direzione da prendere per massimizzare l'efficacia degli investimenti.
+
+Vediamo una panoramica dei principali metodi di sviluppo agile.
+
+TODO
