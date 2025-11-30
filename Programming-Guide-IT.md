@@ -42,7 +42,15 @@ Proprio esplorando il progetto TaggedText si potrà vedere un esempio concreto d
 
 ### Piano strategico
 
-Nel _piano strategico_ possiamo includere il _piano di business_ che cerca principalmente di stimare gli investimenti rispetto ai ricavi attesi o ad altri benefici. Valuta anche i concorrenti, il contesto (economico, sociale, culturale, ecc.), il marketing, il rispetto delle normative e le responsabilità etiche, le strategie di crescita (espansione in altri Paesi, innovazioni, ecc.), come anche i rischi delle strategie ed eventuali piani di mitigazione dei rischi. È anche incluso il _piano di progetto_ che più nello specifico valuta il budget per lo sviluppo, l'allocazione delle risorse e i ruoli richiesti, i traguardi da raggiungere, le tempistiche utili, i criteri di qualità ed altri requisiti strumentali e di ambiente (produzione, testing, ecc.). Altri aspetti sono trattati nel piano strategico, per esempio, si cerca di mettere a fuoco la _visione_ del prodotto (ovvero lo stato futuro che si intende raggiungere) e la _missione_ dell'organizzazione, che ricorda le ragioni e i valori alla base dei vari progetti. Tale piano resta focalizzato sugli aspetti commerciali ed organizzativi e coinvolge parzialmente e indirettamente gli sviluppatori, quindi non mi addentrerò oltre. Infatti, nemmeno TaggedText offre un piano strategico di esempio, a differenza delle fasi successive in cui un esempio sarà presente.
+Nel piano strategico possiamo includere il piano di business, il piano di progetto, la visione e la missione dell'organizzazione. Tale piano resta focalizzato sugli aspetti commerciali ed organizzativi e coinvolge parzialmente e indirettamente gli sviluppatori, quindi non mi addentrerò nei dettagli. Infatti, nemmeno TaggedText offre un piano strategico completo di esempio, giusto uno minimale, a differenza delle fasi successive in cui un miglior esempio sarà presente.
+
+- _Piano di business_: esso cerca principalmente di stimare gli investimenti rispetto ai ricavi attesi o ad altri benefici. Valuta anche i concorrenti, il contesto (economico, sociale, culturale, ecc.), il marketing, il rispetto delle normative e le responsabilità etiche, le strategie di crescita (espansione in altri Paesi, innovazioni, ecc.), come anche i rischi delle strategie ed eventuali piani di mitigazione dei rischi.
+
+- _Piano di progetto_: esso valuta il budget per lo sviluppo, l'allocazione delle risorse e i ruoli richiesti, i traguardi da raggiungere, le tempistiche utili, i criteri di qualità ed altri requisiti strumentali e di ambiente software (produzione, testing, ecc.).
+
+- _Visione_: occorre mettere a fuoco la visione del prodotto, ovvero lo stato futuro che si intende raggiungere.
+
+- _Missione_: riguarda l'organizzazione che avvia l'impresa, la missione ricorda le ragioni e i valori alla base dei vari progetti.
 
 ### Analisi del software
 
