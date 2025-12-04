@@ -48,9 +48,11 @@ Nel piano strategico possiamo includere il piano di business, il piano di proget
 
 - _Piano di progetto_: esso valuta il budget per lo sviluppo, l'allocazione delle risorse e i ruoli richiesti, i traguardi da raggiungere, le tempistiche utili, i criteri di qualità ed altri requisiti strumentali e di ambiente software (produzione, testing, ecc.).
 
-- _Visione_: occorre mettere a fuoco la visione del prodotto, ovvero lo stato futuro che si intende raggiungere.
+- _Visione_: occorre illustrare agli altri quel che di utile vediamo nella realizzazione del prodotto, dunque i suoi usi e il suo potenziale. Bisognerebbe anche descrivere lo stato futuro del progetto, non solo gli obiettivi più vicini, così la visione può fungere da bussola per il progetto.
 
 - _Missione_: riguarda l'organizzazione che avvia l'impresa, la missione ricorda le ragioni e i valori alla base dei vari progetti.
+
+Trovate un esempio, seppure molto limitato, di Piano strategico di TaggedText su: docs/ita/Piano strategico.html
 
 ### Analisi del software
 
