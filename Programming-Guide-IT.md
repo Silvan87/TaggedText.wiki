@@ -1,5 +1,7 @@
 Questo progetto, oltre alla realizzazione della sintassi TaggedText, ha uno scopo didattico. Il progetto vuole anche essere un esempio di un metodo da seguire per sviluppare un software, per documentarlo, per condividere e gestire le versioni del codice, per scrivere codice pulito, manutenibile e testabile, e offrire una guida per conoscere tutti gli aspetti da considerare prima, durante e dopo lo sviluppo, come anche una raccolta di modelli architetturali da usare a seconda delle necessità nei propri software e di alcuni strumenti utili ad uno sviluppatore.
 
+> Gli esempi esterni a questo wiki, indicati tramite un percorso alla cartella e al nome del file html da leggere, non si possono leggere direttamente su GitHub, come questo wiki, ma occorre clonare il progetto TaggedText e aprire i file html ormai in locale che troveranno tutti i riferimenti da cui dipendono.
+
 ## Metodi di sviluppo agile
 
 Ci sono svariati metodi di sviluppo che seguono i _principi agili_, ma probabilmente il più diffuso è **Agile Scrum**. Una sua presentazione dettagliata, come anche un'introduzione ai principi agili, è possibile trovarla sul wiki [Agile Scrum](https://github.com/Silvan87/TaggedText/wiki/Agile-method-adopted-IT#agile-scrum). Inoltre, in questo progetto nato e sviluppato nel tempo libero, ho dovuto seguire una variante di Scrum che rimuove la durata definita di uno _sprint_ e la stima delle _storie utente_. Ho chiamato questa variante [Slow Agile Scrum](https://github.com/Silvan87/TaggedText/wiki/Agile-method-adopted-IT#slow-agile-scrum) approfondita nel relativo wiki.
@@ -38,7 +40,7 @@ Ogni livello ha un _backlog_ (registro) da cui attingere le storie utente o altr
 
 La documentazione del software è un capitolo fondamentale per rendere comprensibile ad altre persone, o persino a noi stessi in futuro, quel che intendiamo fare, quel che abbiamo fatto, come continuare a svilupparlo, e come utilizzarlo. La documentazione può essere molto vasta e di tante tipologie, dipende dal tipo di software che stiamo sviluppando e dagli scopi specifici che ci stiamo ponendo. Sul Web è possibile trovare vari approcci e strumenti alla documentazione, ma non c'è un metodo univoco su ciò che bisogna fornire. Quindi vedremo un elenco di tutte le fasi documentali, attraverso cui la documentazione cresce, che farà da guida alle risorse documentali che si vorranno creare. Sarà lo _sviluppatore full-stack_ (potenzialmente chi si occupa di tutti gli aspetti dello sviluppo) o il team coinvolto con il committente a decidere di quali risorse avvalersi.
 
-Proprio esplorando il progetto TaggedText si potrà vedere un esempio concreto delle risorse documentali create. 
+> Proprio esplorando il progetto TaggedText si potrà vedere un esempio concreto delle risorse documentali create. 
 
 ### Piano strategico
 
@@ -52,7 +54,7 @@ Nel piano strategico possiamo includere il piano di business, il piano di proget
 
 - _Missione_: riguarda l'organizzazione che avvia l'impresa, la missione ricorda le ragioni e i valori alla base dei vari progetti.
 
-Trovate un esempio, seppure molto limitato, di Piano strategico di TaggedText su: docs/ita/Piano strategico.html
+> Trovate un esempio, seppure molto limitato, di Piano strategico di TaggedText su: docs/ita/Piano strategico.html
 
 ### Analisi del software
 
