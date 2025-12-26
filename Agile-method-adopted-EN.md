@@ -95,7 +95,9 @@ To support this method, instead of relying on external servers, I created a dash
 
 ## Slow Sprint
 
-The project was carried out during free time, and therefore irregularly with long pauses. Sprints in Slow Agile Scrum are not time-bound, yet the sprint can still be recognized more as a logical flow than as time-based events. Indeed, there was always a planning phase with the writing of _user stories_. Then, a number of work items (often user stories) were tackled simultaneously, with immediately actionable subtasks assigned, followed by a development phase. Toward the end of the sprint, there was more testing activity to verify regressions, and finally, a new remote version was released so it would be publicly available. If the software is in use, the opportunity may be taken to further explore its behavior and reliability in actual practice.
+The project was carried out during free time, and therefore irregularly with long pauses. Sprints in Slow Agile Scrum are not time-bound, yet the sprint can still be recognized more as a logical flow than as time-based events. Indeed, there was always a planning phase with the writing of _user stories_. Then, a number of work items (often user stories) were tackled simultaneously, with immediately actionable subtasks assigned, followed by a development phase. Toward the end of the sprint, there was more testing activity to verify regressions, and finally, a new remote version was released so it would be publicly available. If the software is usable and useful in some context, the opportunity can be taken to better understand its behavior and reliability in actual practice.
+
+One might consider applying Kanban monitoring to the duration of an activity in a Slow Sprint, given that Scrum and Kanban often complement each other. This would be consistent in a context where project work hours are constant over time, but in a project progressing inconsistently, it would generate significant inconsistencies in duration across activities, even those of the same type, monitored in this way. Therefore, a more predictable and defined concept of _slow_ cannot be achieved.
 
 ## Sprint Planning
 
