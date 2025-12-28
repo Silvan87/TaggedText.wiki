@@ -68,9 +68,9 @@ Si deve prendere una decisione anche per la _licenza_. Se siamo orientati per un
 
 > Un esempio di Analisi dei requisiti di TaggedText è: docs/ita/Analisi dei requisiti.html
 
-#### Analisi tecnica
+#### Documentazione tecnica
 
-L'analisi tecnica si può svolgere partendo dai requisiti individuati. Essa produrrà la documentazione tecnica che ha lo scopo di definire le risorse tecnologiche richieste in relazione ai limiti tecnici entro cui operare, e deve illustrare la struttura del software e le soluzioni adottate, come anche le prassi e le procedure da seguire in tema di qualità, sicurezza e manutenzione. La documentazione tecnica deve continuare ad essere aggiornata lungo il ciclo di vita del software ogni volta che una di queste scelte o soluzioni subisce variazioni. Più in dettaglio, la documentazione tecnica fornirà indicazioni su:
+L'analisi tecnica si può svolgere partendo dai requisiti individuati. Essa produrrà la _documentazione tecnica_ che ha lo scopo di definire le risorse tecnologiche richieste in relazione ai limiti tecnici entro cui operare, e deve illustrare la struttura del software e le soluzioni adottate, come anche le prassi e le procedure da seguire in tema di qualità, sicurezza e manutenzione. La documentazione tecnica deve continuare ad essere aggiornata lungo il ciclo di vita del software ogni volta che una di queste scelte o soluzioni subisce variazioni. Più in dettaglio, la documentazione tecnica fornirà indicazioni su:
 
 - _Vincoli e dipendenze_: l'hardware richiesto, le dipendenze software, le normative da rispettare, i ruoli specializzati coinvolti nello sviluppo in relazione al budget, le scadenze temporali di massima affinché si produca un valore in tempo utile, altri ruoli specializzati se necessari in vista dell'uso finale del prodotto, ed altre dipendenze da mettere in relazione con i vincoli da rispettare.
 
@@ -104,7 +104,7 @@ Per una comoda fruizione del progetto è raccomandabile mettere una sezione o un
 
 ### Documentazione BDD
 
-Quando durante l'analisi tecnica, in merito all'aspetto "sicurezza e qualità", si decide in che modo coprire i metodi con dei test, ovvero seguendo l'approccio Test-Driven Development (TDD), c'è un altro approccio ad un livello logico più astratto, che è quello comportamentale, che permette sia di scrivere dei test per il software, sia di scrivere documentazione. Questo approccio è chiamato Behavior-Driven Development (Sviluppo Guidato dal Comportamento), in sigla BDD.
+Quando durante l'analisi tecnica, in merito all'aspetto "sicurezza e qualità", si decide in che modo coprire i metodi con dei test, ovvero seguendo l'approccio Test-Driven Development (in sigla TDD, Sviluppo guidato dai test), c'è un altro approccio ad un livello logico più astratto, che è quello comportamentale, che permette sia di scrivere dei test per il software, sia di scrivere documentazione. Questo approccio è chiamato Behavior-Driven Development (in sigla BDD, Sviluppo guidato dal comportamento).
 
 La tipologia di test, a differenza degli unit test scritti seguendo il metodo TDD, è più astratta e solitamente sono test E2E (end-to-end), ovvero descrivono un comportamento senza considerare tutti i passaggi intermedi richiesti, tutti i metodi coinvolti o gli eventuali servizi di terze parti chiamati, ma semplicemente dall'estremo lato dell'utente che esegue azioni (end), si verifica che seguano certi effetti sull'ultima componente software aggiornata (to-end), solitamente l'interfaccia, ma potrebbe essere anche la generazione di un file o altri effetti finali.
 
@@ -200,13 +200,13 @@ Sicuramente i commenti non devono essere superflui e vanno aggiornati e curati i
 
 Inoltre, può essere utile sfruttare certe parole chiave dentro i commenti. I più diffusi ambienti di sviluppo già le colorano in modo speciale, per esempio, TODO, BUG, WARNING, TEST. Questo può essere utile qualora è noto un problema (BUG) o un futuro sviluppo che dovrà essere fatto (TODO), ma è così improbabile che possa verificarsi oppure non è una priorità risolverlo immediatamente rispetto ad altro, ma al tempo stesso si rischia di perderlo di vista senza fissare quanto si è compreso con un commento, e così si possono usare questi commenti preceduti da una parola chiave. Sarà facile poterli cercare in tutto il progetto e trovare subito questi punti critici che meritano attenzione. Si tratta anche di concordare con il team le modalità di gestione dei problemi e di stile del codice.
 
-### Test unitari
+### Test unitari TDD
 
 I test unitari sono test rivolti alle singole funzioni o metodi. Se i metodi sono privati, si testano i metodi pubblici che indirettamente useranno quei metodi privati. A seconda dei linguaggi, è persino possibile chiamare un metodo privato dall'esterno, per esempio, in Python i metodi privati sono solo delle convenzioni marcate da un trattino basso iniziale ed una suite (collezione) di _unit test_ potrebbe chiamarli e testarli come un metodo pubblico.
 
 Analogamente ai commenti, abbiamo due visioni un po' divergenti in merito agli unit test. C'è chi raccomanda una copertura molto alta del codice, possibilmente tutto, persino ciò che appare ovvio. Ma la pratica più comune è testare una certa percentuale del codice, quindi se ci sono dei metodi abbastanza ovvi e banali, si possono non coprire con unit test.
 
-La scrittura di unit test fa parte dell'approccio _Test-Driven Development_ (Sviluppo guidato dai test). Secondo questo approccio, si dovrebbe prima scrivere il test di un metodo ancora vuoto, constatare che il test fallisca in queste condizioni, e poi scrivere il codice finché il test non passa. Ogni volta che si aggiornano dei metodi esistenti, anche i test unitari devono essere aggiornati e passare tutti.
+La scrittura di unit test fa parte dell'approccio _Test-Driven Development_ (in sigla TDD, Sviluppo guidato dai test). Secondo questo approccio, si dovrebbe prima scrivere il test di un metodo ancora vuoto, constatare che il test fallisca in queste condizioni, e poi scrivere il codice finché il test non passa. Ogni volta che si aggiornano dei metodi esistenti, anche i test unitari devono essere aggiornati e passare tutti.
 
 Meglio sono state scomposte le funzioni e i metodi, migliori saranno i test unitari che si potranno scrivere per testare il codice. Un rischio in cui non si deve cadere è che sviluppando il codice, i test inizino a passare, magari senza aver compreso pienamente il codice che si è scritto. Questo modo di procedere è pericoloso, bisogna sempre comprendere l'algoritmo che si è scritto e non basarsi solo sui test unitari che passano.
 
