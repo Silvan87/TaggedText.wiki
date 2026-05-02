@@ -306,6 +306,14 @@ I vantaggi visti con l'event-bus valgono anche per il broker: disaccoppiamento d
 
 Siccome i messaggi degli eventi viaggiano attraverso Internet, ci sono principalmente tre modi di recapitare i messaggi: (1) il modello push, in cui il broker notifica attivamente i servizi con una chiamata HTTP; (2) il modello pull, in cui è il servizio a chiedere al broker se ci sono dei messaggi, in questo modo il servizio può autoregolarsi il carico di lavoro evitando il sovraccarico di chiamate; (3) la connessione persistente bidirezionale, in cui il broker viene chiamato e consegna dei messaggi ad una porta temporanea comunicata al broker dal servizio. Anche quando non ci sono messaggi da recapitare, si inviano pacchetti "heartbeat" (cuore che batte) per tenere attiva la connessione e non perdere la porta temporanea in ascolto.
 
+#### Clean Architecture
+
+Presento la Clean Architecture del già menzionato Robert C. Martin, perché ne offre una formalizzazione più strutturata, ma se ne ritrova il principio nell'architettura "esagonale" (che non prevede davvero 6 lati, è solo una forma simbolica), anche detta "porte e adattatori". Questa architettura mette al centro il _dominio_, ovvero le _entità_ che rappresentano gli oggetti del business e le loro regole di funzionamento. Da questo centro, avremo livelli concentrici e quelli più esterni dipenderanno da quelli più interni e mai il contrario.
+
+Il livello successivo è dato dai _casi d'uso_, ovvero che cosa serve fare con gli oggetti del dominio e i relativi flussi. Seguono gli _adattatori delle interfacce_, questi non estendono concetti e regole del dominio, ma si servono di oggetti (nel senso della OOP) per ricevere input ed elaborare e salvare dati. È uno strato di mediazione tra il dominio e i componenti software più concreti, come le interfacce utente, i database, i servizi API, ecc. Anziché legare il dominio a dei framework o driver di database, ci si serve di oggetti intermediari che dipendono dal dominio, ma possono servirsi di diversi framework e diversi driver permettendoci di cambiarli in futuro senza alterare gli strati interni.
+
+Allo strato più esterno troveremo appunto quello chiamato _framework e driver_. Gli oggetti _adattatori delle interfacce_ eseguiranno metodi direttamente sui framework che permettono di generare una UI e interagire con essa, come anche chiamare servizi esterni via API o salvare dati in un database. La dipendenza degli strati esterni da quelli interni è realizzata tramite interfacce negli strati interni, che sapranno quali metodi chiamare, ma senza accesso o conoscenza al codice esterno. Queste interfacce sono infine soddisfatte da un'iniezione di dipendenza.
+
 ### Modelli comportamentali
 
 (in lavorazione)
